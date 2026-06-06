@@ -1,0 +1,14 @@
+.navbar ul{
+    display: flex;
+    background-color: #232f3e;
+    height:600px;
+    width:900px;
+    list-style: none;
+    justify-content: space-evenly;
+    
+    
+}
+.box{
+    color: white;
+    padding: 10px 20px;
+}

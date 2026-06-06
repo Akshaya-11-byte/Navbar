@@ -1,0 +1,14 @@
+.heading{
+    display: flex;
+    align-items: center;
+    background-color: #0a3d6d;
+    justify-content: center;
+    flex-direction: column;
+}
+.items{
+    display: flex;
+    background-color: #1159a6;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+}

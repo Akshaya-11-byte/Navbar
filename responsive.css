@@ -1,0 +1,38 @@
+/*h1{
+    text-align: center;
+}
+div{
+    background-color: bisque/;
+}
+
+
+@media(max-width:600px){
+h1{
+    text-align: start;
+}
+div{
+    background-color: brown;
+}
+}*/
+h1{
+    text-align: start;
+}
+div{
+    background-color: brown;
+}
+@media(max-width:520px){
+    h1{
+        text-align: center;
+    }
+    div{
+        background-color: aqua;
+    }
+}
+@media(max-width:720px){
+    h1{
+        text-align: center;
+    }
+    div{
+        background-color: aqua;
+    }
+}
